@@ -58,7 +58,6 @@ a:hover {
   color: #ffffff;
 }
 
-/* Active page underline */
 .nav-links a.active::after {
   content: "";
   position: absolute;
@@ -69,7 +68,6 @@ a:hover {
   background: rgba(255,255,255,0.6);
 }
 
-/* Mobile */
 @media (max-width: 600px) {
   .site-title {
     font-size: 22px;
@@ -82,30 +80,24 @@ a:hover {
   }
 }
 
-/* logo */
 .logo img {
   width: 200px;
   height: auto;
   display: block;
 }
 
-/* top nav */
 .topnav {
   display: flex;
   flex-direction: column;
   align-items: center;
 
-  /* Brighter + more solid */
   background: rgba(120, 120, 120, 0.32);
 
-  /* Strong frosted-glass effect */
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
 
-  /* Bright highlight border */
   border-bottom: 1px solid rgba(255, 255, 255, 0.22);
 
-  /* Soft glow to lift it from the background */
   box-shadow: 0 6px 25px rgba(255, 255, 255, 0.08);
 
   padding: 16px 30px;
@@ -114,7 +106,6 @@ a:hover {
   z-index: 1000;
 }
 
-/* nav images */
 .nav-links img {
   width: 120px;
   height: auto;
@@ -146,9 +137,9 @@ a:hover {
 
 .about-container {
     width: 100%;
-    max-width: 800px; /* prevents stretching across page */
-    margin: 0 auto;   /* centers the text block */
-    text-align: center; /* optional: looks cleaner than centered paragraphs */
+    max-width: 800px; 
+    margin: 0 auto;  
+    text-align: center;
     padding: 20px 0;
 }
 
@@ -181,19 +172,16 @@ a:hover {
     }
 }
 
-/* ---------- RESPONSIVE: Phones (max-width 600px) ---------- */
 @media (max-width 600px) {
 
     body {
         text-align: center;
     }
 
-    /* shrink GIF */
     .moongirlgif {
         width: 160px;
     }
 
-    /* wrap navbar icons */
     .nav-links {
         display: flex;
         flex-wrap: wrap;
@@ -205,18 +193,15 @@ a:hover {
         width: 70px;
     }
 
-    /* smaller logo */
     .logo img {
         width: 150px;
     }
 
-    /* smaller text margins */
     h1, h2, h3, h5, h6 {
         margin-left: 8px;
         margin-right: 8px;
     }
 
-    /* make Spotify player usable on phones */
     iframe {
         width: 90%;
     }
@@ -247,7 +232,6 @@ a:hover {
   z-index: -1;
 }
 
-/* Individual particles */
 .particle {
   position: absolute;
   width: 3px;
